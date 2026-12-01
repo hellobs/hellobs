@@ -3,8 +3,8 @@
 My research interests lie in **multi-agent simulation**, **HAI**, and **World Models**.
 
 **Current Work**
--  Contributing to the **SRP project**: a Unity-based low-altitude robot simulation training platform. 
--  Building **[MAVIS](https://github.com/hellobs/mavis)**, a Multi-Agent Simulation Framework, at [**HAIDE Lab**](https://haidelab.org/), and contributing to the **Global Trust Challenge 2026** project (multi-agent visualization for AI governance)
+-  Contributing to the **SRP project**: a Unity-based low-altitude robot simulation training platform at [**HAIDE Lab**](https://haidelab.org/). 
+-  Building **[MAVIS](https://github.com/hellobs/mavis)**, a Multi-Agent Simulation Framework, and [**OpenValue**](https://zenodo.org/records/24247837), a participatory governance infrastructure for AI value formation at [**HAIDE Lab**](https://haidelab.org/), contributing to the **Global Trust Challenge 2026**
 -  Building a world model for unmanned farms with UE-based simulation at [**CityGreen**](https://github.com/City-Green).
 
 **Interests**
